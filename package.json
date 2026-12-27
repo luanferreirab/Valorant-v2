@@ -1,0 +1,27 @@
+{
+  "name": "valorant-protocol",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/smoke.cjs"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.0.13",
+    "next": "15.5.31",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sass": "^1.67.0",
+    "swiper": "^14.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.6.2",
+    "@types/react": "18.2.21",
+    "@types/react-dom": "18.2.7",
+    "jsdom": "26.1.0",
+    "typescript": "5.2.2"
+  }
+}
